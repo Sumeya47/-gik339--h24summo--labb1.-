@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labb 1</title>
+</head>
+<body>
+    <h1>Hej! Här hittar du Labb 1</h1>
+      <!-- 
+    Reflektion Uppgift 1
+    1. Beskriver vilken betydelse placeringen av <script>-taggen har. 
+        Vart du placerar <script>-taggen påverkar webbsidans 
+        pretanda och funktionalitet.  <script> i head utan attribut
+        pausar HTML- tolkning och sidvisning. <script> i slutet av
+        body säkerställer att alla DOM-element finns. Om man använder 
+        script med async-attribut laddas asynkront och exekveras
+        det direkt efter nedladning utan att bevara köordningen.
+        Och script med defer-attribut laddas asynkront men exekveras
+        när hela dokumentet är inläst och behåller köordningen.
+        
+        2. Beskriver hur attributet defer fungerar. 
+        När en webbläsare stöter på en <script> med defer-attribut
+        så laddas scriptet parallellt med HTML-tolkningen, scriptets 
+        exekvering skjuts upp tills HTML-tolkningen är klar och 
+        scripten exekveras i samma ordning som de visas i 
+        dokumentet. Detta möjliggör asynkron nedladdning utan att
+        blockera sidrendering samtidigt som köordningen mellan 
+        script bibehålls.
+        
+       -->
+     <script src="script.js"></script>
+</body>
+</html>
